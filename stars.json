@@ -1,7 +1,13 @@
 [
   {
+    "full_name": "bohr109/cs329z-learning-notes",
+    "stargazers_count": 671,
+    "open_issues_count": 12,
+    "forks_count": 48
+  },
+  {
     "full_name": "lunkerchen/tw-ebook-mcp",
-    "stargazers_count": 104,
+    "stargazers_count": 105,
     "open_issues_count": 2,
     "forks_count": 5
   },
@@ -13,129 +19,129 @@
   },
   {
     "full_name": "togg53192-cmd/jailbreaks",
-    "stargazers_count": 27298,
-    "open_issues_count": 69,
-    "forks_count": 5833
+    "stargazers_count": 28233,
+    "open_issues_count": 72,
+    "forks_count": 5956
   },
   {
     "full_name": "xiaolai/the-craft-of-selfteaching",
-    "stargazers_count": 19626,
+    "stargazers_count": 19661,
     "open_issues_count": 206,
-    "forks_count": 18138
+    "forks_count": 18142
   },
   {
     "full_name": "rohitg00/ai-engineering-from-scratch",
-    "stargazers_count": 83038,
-    "open_issues_count": 80,
-    "forks_count": 14967
+    "stargazers_count": 83311,
+    "open_issues_count": 83,
+    "forks_count": 15020
   },
   {
     "full_name": "yanliudesign/mono-color-skill",
-    "stargazers_count": 3822,
+    "stargazers_count": 3856,
     "open_issues_count": 5,
-    "forks_count": 122
+    "forks_count": 125
   },
   {
     "full_name": "Sonarr/Sonarr",
-    "stargazers_count": 18017,
-    "open_issues_count": 107,
-    "forks_count": 2122
+    "stargazers_count": 18055,
+    "open_issues_count": 114,
+    "forks_count": 2125
   },
   {
     "full_name": "yizhiyanhua-ai/fireworks-tech-graph",
-    "stargazers_count": 12175,
+    "stargazers_count": 12191,
     "open_issues_count": 0,
-    "forks_count": 948
+    "forks_count": 950
   },
   {
     "full_name": "MengTo/Skills",
-    "stargazers_count": 10160,
+    "stargazers_count": 10527,
     "open_issues_count": 22,
-    "forks_count": 1148
+    "forks_count": 1180
   },
   {
     "full_name": "musistudio/claude-code-router",
-    "stargazers_count": 38568,
-    "open_issues_count": 1167,
-    "forks_count": 3258
+    "stargazers_count": 38605,
+    "open_issues_count": 1175,
+    "forks_count": 3265
   },
   {
     "full_name": "cporter202/API-mega-list",
-    "stargazers_count": 8518,
-    "open_issues_count": 26,
-    "forks_count": 1665
+    "stargazers_count": 8530,
+    "open_issues_count": 27,
+    "forks_count": 1666
   },
   {
     "full_name": "TauricResearch/TradingAgents",
-    "stargazers_count": 126080,
-    "open_issues_count": 166,
-    "forks_count": 24097
+    "stargazers_count": 126415,
+    "open_issues_count": 174,
+    "forks_count": 24161
   },
   {
     "full_name": "ytdl-org/youtube-dl",
-    "stargazers_count": 141747,
+    "stargazers_count": 141777,
     "open_issues_count": 4090,
-    "forks_count": 10675
+    "forks_count": 10681
   },
   {
     "full_name": "yt-dlp/yt-dlp",
-    "stargazers_count": 214682,
-    "open_issues_count": 2746,
-    "forks_count": 19113
+    "stargazers_count": 215793,
+    "open_issues_count": 2732,
+    "forks_count": 19176
   },
   {
     "full_name": "pymupdf/PyMuPDF",
-    "stargazers_count": 11291,
-    "open_issues_count": 89,
+    "stargazers_count": 11328,
+    "open_issues_count": 91,
     "forks_count": 867
   },
   {
     "full_name": "jnMetaCode/superpowers-zh",
-    "stargazers_count": 8704,
-    "open_issues_count": 5,
-    "forks_count": 807
+    "stargazers_count": 8725,
+    "open_issues_count": 6,
+    "forks_count": 809
   },
   {
     "full_name": "msitarzewski/agency-agents",
-    "stargazers_count": 174195,
-    "open_issues_count": 307,
-    "forks_count": 28536
+    "stargazers_count": 175900,
+    "open_issues_count": 297,
+    "forks_count": 28742
   },
   {
     "full_name": "career-ops-hq/career-ops",
-    "stargazers_count": 87942,
-    "open_issues_count": 731,
-    "forks_count": 16023
+    "stargazers_count": 88747,
+    "open_issues_count": 730,
+    "forks_count": 16114
   },
   {
     "full_name": "Leonxlnx/agentic-ai-prompt-research",
-    "stargazers_count": 2578,
+    "stargazers_count": 2580,
     "open_issues_count": 1,
-    "forks_count": 1036
+    "forks_count": 1035
   },
   {
     "full_name": "ultraworkers/claw-code",
-    "stargazers_count": 194629,
-    "open_issues_count": 6,
-    "forks_count": 106764
+    "stargazers_count": 194461,
+    "open_issues_count": 2,
+    "forks_count": 106704
   },
   {
     "full_name": "serenakeyitan/awesome-notebookLM-prompts",
-    "stargazers_count": 4851,
+    "stargazers_count": 4857,
     "open_issues_count": 2,
-    "forks_count": 694
+    "forks_count": 697
   },
   {
     "full_name": "koala73/worldmonitor",
-    "stargazers_count": 92787,
-    "open_issues_count": 355,
-    "forks_count": 14557
+    "stargazers_count": 94972,
+    "open_issues_count": 372,
+    "forks_count": 14772
   },
   {
     "full_name": "affaan-m/ECC",
-    "stargazers_count": 321228,
-    "open_issues_count": 307,
-    "forks_count": 47038
+    "stargazers_count": 323393,
+    "open_issues_count": 281,
+    "forks_count": 47303
   },
   {
     "full_name": "guo-yu/skills",
@@ -145,38 +151,32 @@
   },
   {
     "full_name": "caiovicentino/polymarket-mcp-server",
-    "stargazers_count": 771,
+    "stargazers_count": 781,
     "open_issues_count": 15,
-    "forks_count": 155
+    "forks_count": 158
   },
   {
     "full_name": "Fission-AI/OpenSpec",
-    "stargazers_count": 76922,
-    "open_issues_count": 247,
-    "forks_count": 5276
+    "stargazers_count": 77148,
+    "open_issues_count": 255,
+    "forks_count": 5281
   },
   {
     "full_name": "anthropics/skills",
-    "stargazers_count": 207037,
-    "open_issues_count": 1625,
-    "forks_count": 24252
+    "stargazers_count": 208385,
+    "open_issues_count": 1631,
+    "forks_count": 24407
   },
   {
     "full_name": "666ghj/BettaFish",
-    "stargazers_count": 42908,
+    "stargazers_count": 42905,
     "open_issues_count": 5,
-    "forks_count": 7663
+    "forks_count": 7661
   },
   {
     "full_name": "volcengine/MineContext",
-    "stargazers_count": 5565,
+    "stargazers_count": 5563,
     "open_issues_count": 134,
     "forks_count": 417
-  },
-  {
-    "full_name": "sskender/pornhub-api",
-    "stargazers_count": 469,
-    "open_issues_count": 0,
-    "forks_count": 95
   }
 ]
