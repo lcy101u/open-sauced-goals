@@ -1,15 +1,15 @@
 [
   {
     "full_name": "nodejs/node",
-    "stargazers_count": 122495,
-    "open_issues_count": 1334,
-    "forks_count": 37887
+    "stargazers_count": 122577,
+    "open_issues_count": 1326,
+    "forks_count": 37522
   },
   {
     "full_name": "rust-lang/rust",
-    "stargazers_count": 121516,
-    "open_issues_count": 12756,
-    "forks_count": 16535
+    "stargazers_count": 121673,
+    "open_issues_count": 12718,
+    "forks_count": 16201
   },
   {
     "full_name": "lcy101u/twitter-api-2020",
@@ -19,8 +19,8 @@
   },
   {
     "full_name": "MunGell/awesome-for-beginners",
-    "stargazers_count": 92468,
-    "open_issues_count": 216,
-    "forks_count": 8104
+    "stargazers_count": 92587,
+    "open_issues_count": 220,
+    "forks_count": 8109
   }
 ]
